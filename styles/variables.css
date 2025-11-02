@@ -1,0 +1,24 @@
+:root {
+  /* Основной шрифт  */
+  --main-font: Roboto;
+  --main-font-size: 1rem;
+  --subtitle-font-size: 2rem;
+  --title-font-size: 3rem;
+  --main-font-weight: 400;
+  --bold-font-weight: 700;
+
+  /* Вариативный шрифт */
+  --var-font: RobotoMono;
+
+  /* Цвета */
+  --page-background-color: #161617;
+  --aside-background-color: #242324;
+  --main-background-color: #f7f7f7;
+  --accent-color: #e1b83a;
+  --title-background-color: #e1e1e1;
+  --main-text-color: #f7f7f7;
+
+  /* Внутренние отступы */
+  --main-padding: 20px;
+
+}
