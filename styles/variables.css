@@ -17,8 +17,18 @@
   --accent-color: #e1b83a;
   --title-background-color: #e1e1e1;
   --main-text-color: #f7f7f7;
+  --black-text-color: #000;
+  --decorate-background-color: #8d8d8d;
 
-  /* Внутренние отступы */
+  /* Отступы */
   --main-padding: 20px;
+  --additional-padding: 10px;
+  --add-info-block-margin: 30px;
+  --section-title-margin: 15px;
+  --header-shift-top: 100px;
+  --main-content-shift-top: 330px;
+
+  /* Изображения */
+  --icon-main-size: 25px;
 
 }
