@@ -24,10 +24,10 @@
   --main-padding: 20px;
   --additional-padding: 10px;
   --add-info-block-margin: 30px;
-  --main-info-block-margin: 40px;
+  --main-info-block-margin: 20px;
   --section-title-margin: 15px;
-  --header-shift-top: 100px;
-  --main-content-shift-top: 360px;
+  --header-shift-top: 50px;
+  --main-content-shift-top: 215px;
 
   /* Изображения */
   --icon-main-size: 25px;
